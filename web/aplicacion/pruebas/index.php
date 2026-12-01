@@ -36,7 +36,8 @@ function cuerpo()
     <a href="expresionesRegulares.php">5- Expresiones regulares</a><br>
     <a href="indexFunciones.php">6- Funciones</a><br>
     <a href="clases.php">7- Clases</a><br>
-    <a href="./pagFormulario.php">8 - Formulario</a>
+    <a href="./pagFormulario.php">8 - Formulario</a><br>
+    <a href="./prue_bd.php">9 - BD</a>
 
 <?php
 }
